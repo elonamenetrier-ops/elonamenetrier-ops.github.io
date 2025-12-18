@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil | Liens Utiles</title>
+    <style>
+        /* CSS - Le design du site */
+        :root {
+            --primary-color: #6366f1;
+            --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --text-color: #2d3436;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: var(--bg-gradient);
+            color: var(--text-color);
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: #ddd;
+            margin-bottom: 1rem;
+            border: 4px solid white;
+            object-fit: cover;
+        }
+
+        h1 { margin: 0.5rem 0; font-size: 1.5rem; }
+        p { color: #636e72; margin-bottom: 1.5rem; }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .link-card {
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+            color: white;
+            background-color: var(--primary-color);
+            border-radius: 10px;
+            font-weight: bold;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            background-color: #4f46e5;
+        }
+
+        footer {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #b2bec3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://via.placeholder.com/150" alt="Photo" class="profile-img">
+        
+        <h1>Jean Dupont</h1>
+        <p>Développeur & Créatif passionné 🚀</p>
+
+        <div class="links">
+            <a href="#" class="link-card">Mon Portfolio</a>
+            <a href="#" class="link-card">Suivez-moi sur Twitter</a>
+            <a href="#" class="link-card">Ma boutique en ligne</a>
+            <a href="#" class="link-card">Contactez-moi</a>
+        </div>
+
+        <footer>
+            © 2024 - Créé avec Gemini
+        </footer>
+    </div>
+
+</body>
+</html>
